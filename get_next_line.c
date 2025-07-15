@@ -6,7 +6,7 @@
 /*   By: dperez-p <dperez-p@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/05/29 11:11:39 by dperez-p          #+#    #+#             */
-/*   Updated: 2025/07/01 09:30:00 by dperez-p         ###   ########.fr       */
+/*   Updated: 2025/07/15 10:01:09 by dperez-p         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -121,7 +121,6 @@ static char	*read_buffsize(int fd, char *global_buffer)
 	free(buffer);
 	return (global_buffer);
 }
-
 
 /*fd < 0 is invalid, same as buffer size*/
 char	*get_next_line(int fd)
